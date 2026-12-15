@@ -1,0 +1,10 @@
+Popa;Maria;20;55.0;165.0;Liber;5;58.5;10;Steaua
+Vasilescu;Ana;22;58.0;168.0;Bras;3;65.2;8;Dinamo
+Georgescu;Elena;19;53.0;163.0;Fluture;7;60.1;12;Rapid
+Munteanu;Ioana;24;60.0;170.0;Spate;4;62.3;9;Steaua
+Dobre;Laura;21;56.0;166.0;Liber;6;55.8;11;Dinamo
+Barbu;Elisa;23;59.0;169.0;Bras;2;68.4;7;Rapid
+Neagu;Bianca;20;54.0;164.0;Fluture;8;59.7;13;Steaua
+Preda;Diana;25;61.0;171.0;Spate;5;63.9;10;Dinamo
+Lazar;Sofia;18;52.0;162.0;Liber;3;57.2;6;Rapid
+Nistor;Eva;22;57.0;167.0;Bras;4;66.1;9;Steaua

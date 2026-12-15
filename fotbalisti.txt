@@ -1,0 +1,10 @@
+Popescu;Andrei;22;75.0;180.0;Steaua;Atacant;10;15;20
+Ionescu;Mihai;25;80.0;185.0;Dinamo;Fundas;4;3;25
+Marin;Alex;21;72.0;178.0;Rapid;Mijlocas;8;7;18
+Dumitru;Vlad;24;78.0;182.0;CFR Cluj;Portar;1;0;22
+Stan;Robert;23;76.0;181.0;Steaua;Atacant;9;12;21
+Radu;Cristian;26;82.0;186.0;Dinamo;Fundas;5;2;26
+Matei;Daniel;20;70.0;175.0;Rapid;Mijlocas;7;5;15
+Ilie;George;27;85.0;188.0;CFR Cluj;Portar;12;0;30
+Enache;Paul;22;74.0;179.0;Steaua;Atacant;11;9;19
+Tudor;Stefan;24;77.0;183.0;Dinamo;Mijlocas;6;6;23
